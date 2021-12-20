@@ -14,7 +14,7 @@
 11. Da li je potrebno imati 'Bolovanje' kao opciju, s obzirom da je potrebno izvršiti smanjenje plate? 
 12. Ako je odgovor na prethodno pitanje da, da li vođa sistema unosi koliko je to smanjenje plate, ili će za sve firme to biti proizvoljno, fiksno? (ako je odgovor na prethodno pitanje ne, preskočiti ovo pitanje)
 13. Da li prilikom dolaska na posao i odlaska na posao radnici trebaju da se prijave da su došli i otišli da bi im se sati sedmičnog rada uračunavali ?
-14. Da li je potrebno napraviti sekciju 'Probni rad' i da li bi ona treba sadržavati nešto više od uposlenika koji je unutar njega i pozicije probnog rada?
+14. Da li je potrebno napraviti sekciju 'Probni rad' i da li bi ona trebala sadržavati nešto više od uposlenika koji je unutar njega i pozicije probnog rada?
 15. Da li je potrebno napraviti sekciju 'Raspored' u kojem bi stajalo ko radi koji dan od koliko do koliko? 
 16. Ako je odgovor na prethodno pitanje 'da' onda me zanima ko to zapravo radi, tj ko pravi taj raspored, da li je to vođa HRM-a ili je to neko drugi iz firme (npr. shift menadžer) ? 
 17. Da li je potrebno formirati profil svakog uposlenika?
