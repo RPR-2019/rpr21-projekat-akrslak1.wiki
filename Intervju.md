@@ -18,6 +18,8 @@
 15. Da li je potrebno napraviti sekciju 'Raspored' u kojem bi stajalo ko radi koji dan od koliko do koliko? 
 16. Ako je odgovor na prethodno pitanje 'da' onda me zanima ko to zapravo radi, tj ko pravi taj raspored, da li je to vođa HRM-a ili je to neko drugi iz firme (npr. shift menadžer) ? 
 17. Da li je potrebno formirati profil svakog uposlenika?
-18. Ako je na prethodno pitanje odgovor 'da', osim imena, prezimena, stručne spreme, pozicije, šta bi još taj profil trebao da sadrži? Da li je to možda slika? 
+18. Ako je na prethodno pitanje odgovor 'da', osim imena, prezimena, datuma rođenja, e-maila, adrese stanovanja, stručne spreme, pozicije, šta bi još taj profil trebao da sadrži? Da li je to možda slika? 
 19. Da li je potrebno prilikom 'otkaza'/'unapređenja' uposlenika skroz obrisati ili da ostane, da ima idalje njegov profil, ali da više nije na nekoj poziciji prijavljen, sa informacijama od kada do kada je radio na toj poziciji? 
 20. Da li je potrebno stvoriti polje 'Osiguranje' sa informacijom na koji način i kod koga su osigurani, s obzirom da firma osigurava uposlenika? 
+21. Ova aplikacija treba da ima i admina, koji može pratiti i rad menadžera firmi i samih uposlenika, ili ? 
+22. Da li je bitan spol uposlenika, s obzirom da neke firme imaju poslove koje mogu raditi samo žene i poslove koje mogu raditi samo muškarci? 
