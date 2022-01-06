@@ -38,8 +38,16 @@ Odgovor: Da.
 Odgovor: Nema smanjenja plate zbog godišnjeg odmora, a i ne treba se voditi godišnji odmor u ovoj aplikaciji.
 
 10. Ako je odgovor na prethodno pitanje da, da li vođa sistema unosi koliko je to smanjenje plate, ili će za sve firme to biti proizvoljno, fiksno? (ako je odgovor na prethodno pitanje ne, preskočiti ovo pitanje) 
+
+Odgovor: Ne
+
 11. Da li je potrebno imati 'Bolovanje' kao opciju, s obzirom da je potrebno izvršiti smanjenje plate? 
+
+Odgovor: Ne
+
 12. Ako je odgovor na prethodno pitanje da, da li vođa sistema unosi koliko je to smanjenje plate, ili će za sve firme to biti proizvoljno, fiksno? (ako je odgovor na prethodno pitanje ne, preskočiti ovo pitanje)
+
+Odgovor: Ne
 
 13. Da li prilikom dolaska na posao i odlaska na posao radnici trebaju da se prijave da su došli i otišli da bi im se sati sedmičnog rada uračunavali ?
 
